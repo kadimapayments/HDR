@@ -121,25 +121,42 @@ export function ContactForm({ source }: ContactFormProps) {
         </div>
       </div>
 
-      <div>
-        <label
-          htmlFor="stage"
-          className="mb-2 block text-xs font-medium uppercase tracking-wider text-neutral-warm-500"
-        >
-          Project Stage
-        </label>
-        <select
-          id="stage"
-          name="stage"
-          className="w-full border border-neutral-warm-200 bg-white px-4 py-3 text-sm text-neutral-warm-900 transition-colors focus:border-brand-terracotta focus:outline-none"
-        >
-          <option value="">Select one</option>
-          <option value="planning">Planning / Early Design</option>
-          <option value="design">Design Development</option>
-          <option value="permitting">Permitting</option>
-          <option value="construction">Construction</option>
-          <option value="replacing">Replacing Existing Windows</option>
-        </select>
+      <div className="grid gap-6 md:grid-cols-2">
+        <div>
+          <label
+            htmlFor="projectAddress"
+            className="mb-2 block text-xs font-medium uppercase tracking-wider text-neutral-warm-500"
+          >
+            Project Address *
+          </label>
+          <input
+            id="projectAddress"
+            name="projectAddress"
+            type="text"
+            required
+            className="w-full border border-neutral-warm-200 bg-white px-4 py-3 text-sm text-neutral-warm-900 transition-colors focus:border-brand-terracotta focus:outline-none"
+          />
+        </div>
+        <div>
+          <label
+            htmlFor="stage"
+            className="mb-2 block text-xs font-medium uppercase tracking-wider text-neutral-warm-500"
+          >
+            Project Stage
+          </label>
+          <select
+            id="stage"
+            name="stage"
+            className="w-full border border-neutral-warm-200 bg-white px-4 py-3 text-sm text-neutral-warm-900 transition-colors focus:border-brand-terracotta focus:outline-none"
+          >
+            <option value="">Select one</option>
+            <option value="planning">Planning / Early Design</option>
+            <option value="design">Design Development</option>
+            <option value="permitting">Permitting</option>
+            <option value="construction">Construction</option>
+            <option value="replacing">Replacing Existing Windows</option>
+          </select>
+        </div>
       </div>
 
       <div>
@@ -147,12 +164,13 @@ export function ContactForm({ source }: ContactFormProps) {
           htmlFor="message"
           className="mb-2 block text-xs font-medium uppercase tracking-wider text-neutral-warm-500"
         >
-          Message
+          Message *
         </label>
         <textarea
           id="message"
           name="message"
           rows={5}
+          required
           className="w-full border border-neutral-warm-200 bg-white px-4 py-3 text-sm text-neutral-warm-900 transition-colors focus:border-brand-terracotta focus:outline-none"
           placeholder="Tell us about your project..."
         />

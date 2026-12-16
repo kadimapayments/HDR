@@ -143,13 +143,15 @@ export function Header() {
             </Link>
             <div className="hidden lg:block">
               <Button
-                href="/submit-plans"
+                href="https://rapidpaylink.com/portal/47ZCT/auth/login"
+                target="_blank"
+                rel="noopener noreferrer"
                 variant="primary"
                 size="sm"
                 className="whitespace-nowrap"
-                onClick={() => trackEvent("cta_click", { label: "Submit Plans", location: "header" })}
+                onClick={() => trackEvent("cta_click", { label: "Pay Invoice", location: "header" })}
               >
-                Submit Plans
+                Pay Invoice
               </Button>
             </div>
 

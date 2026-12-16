@@ -26,14 +26,15 @@ export async function POST(req: Request) {
     const email = (form.get("email") as string) || "";
     const phone = (form.get("phone") as string) || "";
     const role = (form.get("role") as string) || "";
+    const projectAddress = (form.get("projectAddress") as string) || "";
     const stage = (form.get("stage") as string) || "";
     const message = (form.get("message") as string) || "";
     const source = (form.get("source") as string) || "";
     const isFireRebuild = source === "fire-rebuild";
 
-    if (!name || !email) {
+    if (!name || !email || !message) {
       return NextResponse.json(
-        { ok: false, error: "Name and email are required." },
+        { ok: false, error: "Name, email, and message are required." },
         { status: 400 }
       );
     }
@@ -46,13 +47,14 @@ export async function POST(req: Request) {
       `*Email:* ${email}`,
       phone && `*Phone:* ${phone}`,
       role && `*Role:* ${role}`,
+      projectAddress && `*Project Address:* ${projectAddress}`,
       stage && `*Project Stage:* ${stage}`,
       message && `\n*Message:*\n${message}`,
     ]
       .filter(Boolean)
       .join("\n");
 
-    await saveSubmission("contact", { name, email, phone, role, stage, message, isFireRebuild }).catch((err) =>
+    await saveSubmission("contact", { name, email, phone, role, projectAddress, stage, message, isFireRebuild }).catch((err) =>
       console.error("[contact] failed to save submission", err),
     );
 

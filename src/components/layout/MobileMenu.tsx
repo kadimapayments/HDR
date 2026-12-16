@@ -55,6 +55,23 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
                   hidden: { opacity: 0, x: -20 },
                   visible: { opacity: 1, x: 0 },
                 }}
+              >
+                <a
+                  href="https://rapidpaylink.com/portal/47ZCT/auth/login"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={onClose}
+                  className="block py-3 font-serif text-3xl font-semibold text-white transition-colors hover:text-brand-terracotta"
+                >
+                  Pay Invoice
+                </a>
+              </motion.div>
+
+              <motion.div
+                variants={{
+                  hidden: { opacity: 0, x: -20 },
+                  visible: { opacity: 1, x: 0 },
+                }}
                 className="pt-8"
               >
                 <span onClick={onClose}>
