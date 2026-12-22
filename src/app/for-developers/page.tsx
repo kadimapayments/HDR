@@ -8,6 +8,7 @@ import { Heading } from "@/components/ui/Heading";
 import { Button } from "@/components/ui/Button";
 import { AnimatedReveal } from "@/components/shared/AnimatedReveal";
 import { FinalCTA } from "@/components/home/FinalCTA";
+import { MANUFACTURERS } from "@/lib/constants";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "For Developers",
@@ -44,7 +45,7 @@ const steps = [
 ];
 
 const capabilities = [
-  "Volume pricing across 9+ premium manufacturers",
+  `Volume pricing across ${MANUFACTURERS.length} premium manufacturers`,
   "Spec consistency across all unit types and buildings",
   "Value engineering without downgrading aesthetics",
   "Phase-based delivery coordination",
@@ -78,7 +79,7 @@ export default function ForDevelopersPage() {
                   in line and finishes consistent. We handle all of it.
                 </p>
                 <p>
-                  We carry nine premium manufacturers and can develop a unified
+                  We carry {MANUFACTURERS.length} premium manufacturers and can develop a unified
                   product plan across your project, or value-engineer specific
                   unit types, while maintaining a cohesive design language
                   throughout the development.

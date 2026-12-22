@@ -8,6 +8,7 @@ import { Heading } from "@/components/ui/Heading";
 import { Button } from "@/components/ui/Button";
 import { AnimatedReveal } from "@/components/shared/AnimatedReveal";
 import { FinalCTA } from "@/components/home/FinalCTA";
+import { MANUFACTURERS } from "@/lib/constants";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "For Homeowners",
@@ -47,7 +48,7 @@ const benefits = [
   {
     title: "No Overwhelm",
     description:
-      "We carry 9+ manufacturers with hundreds of configurations. Instead of handing you a catalog, we narrow it down to the right options for your specific project.",
+      `We carry ${MANUFACTURERS.length} manufacturers with hundreds of configurations. Instead of handing you a catalog, we narrow it down to the right options for your specific project.`,
   },
   {
     title: "Showroom Experience",

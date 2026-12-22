@@ -8,6 +8,7 @@ import { Heading } from "@/components/ui/Heading";
 import { Button } from "@/components/ui/Button";
 import { AnimatedReveal } from "@/components/shared/AnimatedReveal";
 import { FinalCTA } from "@/components/home/FinalCTA";
+import { MANUFACTURERS } from "@/lib/constants";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "For Architects",
@@ -44,7 +45,7 @@ const steps = [
 ];
 
 const capabilities = [
-  "Multi-manufacturer product matching across 9+ premium brands",
+  `Multi-manufacturer product matching across ${MANUFACTURERS.length} premium brands`,
   "Detailed takeoffs from architectural drawings",
   "Energy performance analysis for Title 24 compliance",
   "Custom configuration and engineering support",
@@ -79,7 +80,7 @@ export default function ForArchitectsPage() {
                   performance and design.
                 </p>
                 <p>
-                  We carry nine premium manufacturers and can mix and match across
+                  We carry {MANUFACTURERS.length} premium manufacturers and can mix and match across
                   brands to find the optimal solution for each opening in your
                   project. One manufacturer rarely does everything best, and we
                   have the expertise to navigate those decisions with you.
