@@ -10,7 +10,6 @@ const manufacturerSlugs = [
   "loewen",
   "marvin",
   "nanawall",
-  "windsor",
   "all-weather",
   "iwc",
   "plygem",

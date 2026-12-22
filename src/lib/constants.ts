@@ -35,7 +35,6 @@ export const MANUFACTURERS = [
   { name: "Loewen", slug: "loewen", logo: "/images/manufacturers/loewen.jpg" },
   { name: "Marvin", slug: "marvin", logo: "/images/manufacturers/marvin.jpg" },
   { name: "NanaWall", slug: "nanawall", logo: "/images/manufacturers/nanawall.webp" },
-  { name: "Windsor", slug: "windsor", logo: "/images/manufacturers/windsor.png" },
   { name: "All Weather", slug: "all-weather", logo: "/images/manufacturers/all-weather.svg" },
   { name: "IWC", slug: "iwc", logo: "/images/manufacturers/iwc.jpeg" },
   { name: "Ply Gem", slug: "plygem", logo: "/images/manufacturers/plygem.jpg" },
@@ -49,7 +48,6 @@ export const MARQUEE_BRANDS = [
   { name: "NanaWall", slug: "nanawall", logo: "/images/manufacturers/nanawall.webp", scale: 0.55 },
   { name: "Euroline", slug: "euroline", logo: "/images/manufacturers/euroline.png", scale: 1.3 },
   { name: "LaCantina", slug: "lacantina", logo: "/images/manufacturers/lacantina.webp", scale: 0.7 },
-  { name: "Windsor", slug: "windsor", logo: "/images/manufacturers/windsor.png", scale: 0.55 },
   { name: "TruStile", slug: "trustile", logo: "/images/interiors/trustile.webp", scale: 0.55, link: "/interiors" },
 ] as const;
 

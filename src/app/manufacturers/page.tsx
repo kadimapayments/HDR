@@ -103,15 +103,6 @@ const manufacturers = [
     description:
       "The pioneer of the modern folding glass wall. NanaWall systems open entire walls with engineered precision: folding, sliding, frameless, and single-track configurations for every architectural intent.",
   },
-  {
-    name: "Windsor",
-    slug: "windsor",
-    tagline: "Quiet Craftsmanship in Wood & Clad",
-    tier: "Premium",
-    materials: ["Aluminum-Clad Wood", "Fiberglass", "Vinyl"],
-    description:
-      "Family-owned Iowa manufacturer with a strong design point of view. The Pinnacle line delivers premium aluminum-clad wood with refined sightlines, while Legend, Next Dimension, and Pioneer cover wood, fiberglass, and vinyl across price points.",
-  },
   // Value
   {
     name: "All Weather",

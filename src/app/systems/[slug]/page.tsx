@@ -49,7 +49,6 @@ const systemData: Record<
       { name: "Fleetwood", slug: "fleetwood" },
       { name: "Andersen", slug: "andersen" },
       { name: "Euroline", slug: "euroline" },
-      { name: "Windsor", slug: "windsor" },
     ],
   },
   "steel-windows": {
@@ -158,7 +157,6 @@ const systemData: Record<
       { name: "NanaWall", slug: "nanawall" },
       { name: "Euroline", slug: "euroline" },
       { name: "LaCantina", slug: "lacantina" },
-      { name: "Windsor", slug: "windsor" },
     ],
   },
   "oversized-openings": {
@@ -189,7 +187,6 @@ const systemData: Record<
       { name: "LaCantina", slug: "lacantina" },
       { name: "NanaWall", slug: "nanawall" },
       { name: "Euroline", slug: "euroline" },
-      { name: "Windsor", slug: "windsor" },
       { name: "Loewen", slug: "loewen" },
     ],
   },
@@ -253,11 +250,10 @@ const systemData: Record<
     category: "Smart Home",
     images: ["/images/systems/automated-systems.jpg", "/images/showroom/162A0773.jpg"],
     description:
-      "Motorized windows and doors integrate seamlessly with your smart home ecosystem, responding to schedules, sensors, and voice commands via Marvin's Connected Home platform and Windsor's automated systems.",
+      "Motorized windows and doors integrate seamlessly with your smart home ecosystem, responding to schedules, sensors, and voice commands via Marvin's Connected Home platform.",
     features: [
       "Motorized operation via app, remote, or voice",
       "Marvin Connected Home platform integration",
-      "Windsor Pinnacle automated gliding door systems",
       "Compatible with Apple Home, Google Home, and Amazon Alexa",
       "Lutron, Control4, Crestron, and Savant integration",
       "Programmable schedules and scene-based automations",
@@ -273,7 +269,6 @@ const systemData: Record<
     ],
     manufacturers: [
       { name: "Marvin", slug: "marvin" },
-      { name: "Windsor", slug: "windsor" },
     ],
   },
   "window-wall": {
@@ -326,7 +321,6 @@ const systemData: Record<
     ],
     manufacturers: [
       { name: "Fleetwood", slug: "fleetwood" },
-      { name: "Windsor", slug: "windsor" },
     ],
   },
 };
